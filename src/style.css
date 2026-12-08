@@ -488,6 +488,8 @@ p { margin: 0 0 1em; }
 .capa--ceu { background: var(--ceu); color: var(--noite); }
 .capa--ceu::before { background: #fff; opacity: .4; }
 .capa--tinta { background: var(--noite); }
+.capa--brilho { background: radial-gradient(120% 90% at 80% 10%, rgba(255,255,255,.35), transparent 60%), var(--noite); }
+.capa--brilho::before { background: #fff; opacity: .22; }
 .capa img { position: relative; width: 56px; height: 56px; border-radius: 50%; background: #fff; padding: 4px; }
 .capa span { position: relative; font: 400 1.25rem var(--serif); font-style: italic; }
 .artigo .capa { border-radius: var(--raio); aspect-ratio: 16 / 6; margin: 8px 0 40px; }
